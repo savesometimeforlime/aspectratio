@@ -1,15 +1,18 @@
 # Aspect Ratio Plugin
 
-I used an LLM to update the broken plugin to work on modern Stash versions. 
-
 > [!WARNING]
-> Back up your database before using this plugin! It has NOT been properly tested.
+> **Back up your database before using this plugin!** I used an LLM to update the code to work with modern Stash versions, and it has **NOT** been properly tested.
 
 ## Requirements
 
 You need to install `stashapp-tools` either manually or via a plugin such as 
 [PythonToolsInstaller](https://github.com/stashapp/CommunityScripts/tree/main/plugins/PythonToolsInstaller)
 
+## Installation
+
+While you can download and install the zip manually, I instead suggest adding my stash-plugins repo as a source on your Stash server.
+
+`https://savesometimeforlime.github.io/stash-plugins/main/index.yml`
 
 ## License
 
