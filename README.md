@@ -14,6 +14,8 @@ While you can download and install the zip manually, I instead suggest adding my
 
 `https://savesometimeforlime.github.io/stash-plugins/main/index.yml`
 
-## License
+## License / Legal
 
-This fork exists because the original [scruffynerf/aspectratio](https://github.com/scruffynerf/aspectratio) code was non-functional and (as of writing) seemingly abandoned. I am not adding a license, as the original repo also did not contain a license. If you are one of the original authors and have an issue with this, kindly reach out. I simply wanted a functional plugin.
+This fork exists because the original [scruffynerf/aspectratio](https://github.com/scruffynerf/aspectratio) code was non-functional and (as of writing) seemingly abandoned. I did open a [PR in the upstream repo](https://github.com/scruffynerf/aspectratio/pull/2) with these changes, just in case the original author is still active.
+
+In the meantime, I am not adding a license, as the original repo also did not contain a license. If you are one of the original authors, please reach out if you want me to take this down.
