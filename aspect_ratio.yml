@@ -1,7 +1,7 @@
 name: Aspect Ratio tagger
 description: Adds Ratio tags on Scene Create
 version: 0.2.0
-url: https://github.com/scruffynerf/AspectRatio
+url: https://github.com/savesometimeforlime/aspectratio
 exec:
   - python
   - "{pluginDir}/aspect_ratio.py"
